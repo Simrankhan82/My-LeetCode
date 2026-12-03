@@ -1,4 +1,4 @@
-class MyQueue {
+ class MyQueue {
     Stack<Integer> input ; 
     Stack<Integer> output ; 
     public MyQueue() {   
